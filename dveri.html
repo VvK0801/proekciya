@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Двери скрытого монтажа — ПРОЕКЦИЯ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>.btn,.nav-cta,.related-links a{border-radius:999px!important}.dir-card,.port-card,.val-grid,.modal-box{border-radius:16px!important}.icon-btn,.modal-close{border-radius:50%!important}</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a href="index.html" class="logo"><svg viewBox="0 0 40 40"><path d="M8 14 L20 7 L32 14 L32 26 L20 33 L8 26 Z M14 14 L14 26 M20 14 L20 26 M26 14 L26 26" fill="none" stroke="currentColor" stroke-width="1.4"/></svg><span>ПРОЕКЦИЯ</span></a>
+  <ul class="nav-links">
+    <li><a href="shkafy.html">Корпусная мебель</a></li><li><a href="kuhni.html">Кухни</a></li><li><a href="dveri.html" class="active">Двери</a></li><li><a href="steny.html">Стены</a></li><li><a href="veneer.html">Шпон и премиум</a></li><li><a href="portfolio.html">Портфолио</a></li>
+  </ul>
+  <div class="nav-icons">
+    <button class="icon-btn" onclick="openModal('modal-client')"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></svg></button>
+    <a class="icon-btn link" href="designers.html"><svg viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></a>
+    <button class="icon-btn" onclick="openModal('modal-job')"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg></button>
+    <button class="nav-cta" onclick="location.href='contacts.html'">Оставить заявку</button>
+  </div>
+</div></header>
+
+<div class="wrap breadcrumbs"><a href="index.html">Главная</a> / Двери скрытого монтажа</div>
+
+<section class="page-hero"><div class="wrap">
+  <h1>Двери скрытого монтажа</h1>
+  <p>Под покраску, белые, с рисунком ЛДСП, шпон. Вровень со стеной — без наличников и коробок.</p>
+  <p style="margin-top:10px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--terra-deep)">от 18 000 ₽ · от 14 дней · под ключ</p>
+</div></section>
+
+<section><div class="wrap">
+  <div class="sec-head reveal"><span class="sec-label">Типы</span><h2 class="sec-title">Четыре<br>варианта</h2></div>
+  <div class="port-grid reveal">
+    <a class="port-card" href="#"><img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=900&q=80" alt="Под покраску"><div class="port-overlay"><h3>Под покраску</h3><p>МДФ · любой цвет</p></div></a>
+    <a class="port-card" href="#"><img src="https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?w=900&q=80" alt="Белые"><div class="port-overlay"><h3>Белые</h3><p>Эмаль · минимализм</p></div></a>
+    <a class="port-card" href="#"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=900&q=80" alt="ЛДСП"><div class="port-overlay"><h3>ЛДСП с рисунком</h3><p>Декор · практичность</p></div></a>
+    <a class="port-card" href="#"><img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=900&q=80" alt="Шпон"><div class="port-overlay"><h3>Шпон</h3><p>Премиум · живая текстура</p></div></a>
+  </div>
+  <div class="related reveal">
+    <h3>Смотрите также</h3>
+    <div class="related-links">
+      <a href="shkafy.html">Корпусная мебель</a><a href="kuhni.html">Кухни</a><a href="steny.html">Стены</a><a href="veneer.html">Шпон и премиум</a><a href="portfolio.html">Портфолио</a>
+    </div>
+  </div>
+</div></section>
+
+<section class="cta"><div class="wrap cta-grid">
+  <div class="reveal"><h2>Обсудим ваши двери</h2><p>Оставьте заявку — подберём тип, материал и рассчитаем стоимость.</p></div>
+  <div class="cta-btns reveal"><a href="contacts.html" class="btn btn-primary">Оставить заявку</a></div>
+</div></section>
+
+<footer><div class="wrap foot"><span>© 2026 ПРОЕКЦИЯ</span><span>Проектируем пространство.</span><span><a href="privacy.html">Политика</a> · <a href="consent.html">Согласие ПДн</a></span></div></footer>
+
+<div class="modal" id="modal-client"><div class="modal-backdrop" onclick="closeModal('modal-client')"></div><div class="modal-box"><button class="modal-close" onclick="closeModal('modal-client')"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button><h3>Анкета клиента</h3><form class="form" onsubmit="event.preventDefault();alert('Заявка отправлена.');closeModal('modal-client');this.reset();"><div class="field"><input type="text" placeholder=" " required><label>Имя</label></div><div class="field"><input type="tel" placeholder=" " required><label>Телефон</label></div><div class="field"><textarea rows="2" placeholder=" "></textarea><label>Комментарий</label></div><label class="checkbox-line"><input type="checkbox" required><span>Согласен с <a href="privacy.html" target="_blank">политикой</a></span></label><button type="submit" class="btn btn-primary">Отправить</button></form></div></div>
+<div class="modal" id="modal-job"><div class="modal-backdrop" onclick="closeModal('modal-job')"></div><div class="modal-box"><button class="modal-close" onclick="closeModal('modal-job')"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button><h3>Работа в бюро</h3><form class="form" onsubmit="event.preventDefault();alert('Анкета отправлена.');closeModal('modal-job');this.reset();"><div class="field"><input type="text" placeholder=" " required><label>Имя</label></div><div class="field"><input type="tel" placeholder=" " required><label>Телефон</label></div><div class="field"><select><option>Сборщик</option><option>Монтажник</option><option>Дизайнер</option><option>Менеджер</option></select></div><label class="checkbox-line"><input type="checkbox" required><span>Согласен с <a href="privacy.html" target="_blank">политикой</a></span></label><button type="submit" class="btn btn-primary">Отправить</button></form></div></div>
+<div class="cookie" id="cookie"><span>Мы используем cookie. <a href="privacy.html">Политика</a>.</span><button onclick="document.getElementById('cookie').classList.remove('show');localStorage.setItem('cookie','1')">Принять</button></div>
+<script>
+function openModal(id){document.getElementById(id).classList.add('open');document.body.style.overflow='hidden';}
+function closeModal(id){document.getElementById(id).classList.remove('open');document.body.style.overflow='';}
+if(!localStorage.getItem('cookie'))document.getElementById('cookie').classList.add('show');
+const io=new IntersectionObserver((e)=>{e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}});},{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+<script src="lightbox.js"></script>
+</body>
+</html>
